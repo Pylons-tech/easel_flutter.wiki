@@ -1,1 +1,2 @@
-Welcome to the easel_flutter wiki!
+Welcome to Easel,
+Easel is a NFT minter for the pylons chain. You can mint image, video , 3d and audio. You can not only charge your clients in pylons but also in multiple other IBC coins or with simply stripe.
